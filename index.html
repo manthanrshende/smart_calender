@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Study Compass helps students turn deadlines into calm daily study plans."
+    />
+    <title>Study Compass | Student Planner</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Smart Calendar for Students</p>
+          <h1 id="hero-title">Turn deadlines into a humane study plan.</h1>
+          <p class="hero-copy">
+            Study Compass balances classes, focus blocks, breaks, and assignment urgency
+            so students know exactly what to do next without burning out.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#planner">Build my plan</a>
+            <a class="button ghost" href="#insights">See insights</a>
+          </div>
+        </div>
+        <aside class="focus-card" aria-label="Today's focus summary">
+          <span class="pulse"></span>
+          <p>Next best move</p>
+          <strong id="nextTask">Add your first assignment</strong>
+          <small id="nextTaskMeta">We’ll prioritize it by due date, effort, and energy.</small>
+        </aside>
+      </section>
+
+      <section class="dashboard" id="planner">
+        <form class="planner-card" id="taskForm">
+          <div class="section-heading">
+            <p class="eyebrow">Planner</p>
+            <h2>Add a study mission</h2>
+          </div>
+          <label>
+            Assignment or exam
+            <input id="taskName" type="text" placeholder="Biology lab report" required />
+          </label>
+          <div class="form-grid">
+            <label>
+              Course
+              <input id="courseName" type="text" placeholder="BIO 104" required />
+            </label>
+            <label>
+              Due date
+              <input id="dueDate" type="date" required />
+            </label>
+          </div>
+          <div class="form-grid">
+            <label>
+              Effort hours
+              <input id="effortHours" type="number" min="1" max="40" value="3" required />
+            </label>
+            <label>
+              Energy needed
+              <select id="energyLevel">
+                <option value="3">Deep focus</option>
+                <option value="2">Medium focus</option>
+                <option value="1">Light review</option>
+              </select>
+            </label>
+          </div>
+          <button class="button primary full" type="submit">Add to compass</button>
+        </form>
+
+        <section class="planner-card timeline" aria-labelledby="timeline-title">
+          <div class="section-heading row">
+            <div>
+              <p class="eyebrow">Priority timeline</p>
+              <h2 id="timeline-title">What to tackle first</h2>
+            </div>
+            <button class="button ghost compact" id="resetDemo" type="button">Reset demo</button>
+          </div>
+          <div id="taskList" class="task-list"></div>
+        </section>
+      </section>
+
+      <section class="insights" id="insights" aria-labelledby="insights-title">
+        <div class="section-heading center">
+          <p class="eyebrow">Wellbeing-aware</p>
+          <h2 id="insights-title">Built for real student life</h2>
+        </div>
+        <div class="insight-grid">
+          <article>
+            <span>⏱️</span>
+            <h3>Focus blocks</h3>
+            <p>Splits big assignments into realistic 45-minute sessions with buffer time.</p>
+          </article>
+          <article>
+            <span>🧠</span>
+            <h3>Energy matching</h3>
+            <p>Surfaces deep-work tasks when urgency is high and effort needs attention.</p>
+          </article>
+          <article>
+            <span>🌱</span>
+            <h3>Burnout guard</h3>
+            <p>Flags overloaded days and suggests lighter review before deadlines pile up.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
